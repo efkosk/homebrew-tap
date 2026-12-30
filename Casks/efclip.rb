@@ -1,6 +1,6 @@
 cask "efclip" do
-  version "1.0.9"
-  sha256 "3a0ed3961ac80b183bb1d53e2063c656a7707cd00f5fff57257b9a1bb111da38"
+  version "1.0.10"
+  sha256 "81f50139f8b0d3c6e5e94ecae5ffd97d75688b68f777d26cab800e4131dd6d2c"
 
   url "https://cdn.efkey.app/efclip/EFClip-#{version}.dmg"
   name "EFClip"
